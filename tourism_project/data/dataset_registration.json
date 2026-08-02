@@ -1,0 +1,11 @@
+{
+  "dataset": "tourism_project/data/tourism.csv",
+  "rows": 4128,
+  "columns": 21,
+  "missing_values": 0,
+  "target_column": "ProdTaken",
+  "class_distribution": {
+    "0": 3331,
+    "1": 797
+  }
+}

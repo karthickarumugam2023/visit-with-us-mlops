@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+
+# Local MLflow files
+tourism_project/mlflow/
+*.db
+
+# Colab/runtime files
+/content/

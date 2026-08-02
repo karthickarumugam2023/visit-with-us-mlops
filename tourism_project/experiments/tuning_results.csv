@@ -1,0 +1,9 @@
+params,mean_test_score,std_test_score,mean_train_score,rank_test_score
+"{'xgbclassifier__learning_rate': 0.1, 'xgbclassifier__max_depth': 5, 'xgbclassifier__n_estimators': 200}",0.7432969228863359,0.00830608888042285,0.9868342955808558,1
+"{'xgbclassifier__learning_rate': 0.05, 'xgbclassifier__max_depth': 5, 'xgbclassifier__n_estimators': 200}",0.7155047046271378,0.005724771034225924,0.9209905493102853,2
+"{'xgbclassifier__learning_rate': 0.1, 'xgbclassifier__max_depth': 5, 'xgbclassifier__n_estimators': 100}",0.7138876116920859,0.01605098797336487,0.9309087639125124,3
+"{'xgbclassifier__learning_rate': 0.05, 'xgbclassifier__max_depth': 5, 'xgbclassifier__n_estimators': 100}",0.6815403007640136,0.011430583457302222,0.8423526072924462,4
+"{'xgbclassifier__learning_rate': 0.1, 'xgbclassifier__max_depth': 3, 'xgbclassifier__n_estimators': 200}",0.6437932797064514,0.017469845367869562,0.7934242150707359,5
+"{'xgbclassifier__learning_rate': 0.1, 'xgbclassifier__max_depth': 3, 'xgbclassifier__n_estimators': 100}",0.6242196984376471,0.01203711020615727,0.7273261334589648,6
+"{'xgbclassifier__learning_rate': 0.05, 'xgbclassifier__max_depth': 3, 'xgbclassifier__n_estimators': 200}",0.618117041451247,0.013668513319228437,0.7230966912133029,7
+"{'xgbclassifier__learning_rate': 0.05, 'xgbclassifier__max_depth': 3, 'xgbclassifier__n_estimators': 100}",0.5985767439395092,0.012532382395031091,0.6657106904064308,8

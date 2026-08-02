@@ -1,0 +1,19 @@
+{
+  "best_params": {
+    "xgbclassifier__learning_rate": 0.1,
+    "xgbclassifier__max_depth": 5,
+    "xgbclassifier__n_estimators": 200
+  },
+  "metrics": {
+    "test_accuracy": 0.9249394673123487,
+    "test_precision": 0.7975460122699386,
+    "test_recall": 0.8176100628930818,
+    "test_f1": 0.8074534161490683,
+    "test_roc_auc": 0.9572289327034597,
+    "train_accuracy": 0.9894003634161115,
+    "train_f1": 0.9731800766283525
+  },
+  "classification_threshold": 0.5,
+  "scale_pos_weight": 4.175548589341693,
+  "mlflow_run_id": "d8d711efe57f474994f74b14b6b7c6f2"
+}
